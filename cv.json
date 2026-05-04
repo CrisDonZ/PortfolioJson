@@ -1,0 +1,196 @@
+{
+  "basics": {
+    "name": "Cristian Eduardo Delgado Jaimes",
+    "label": "Programador React Junior",
+    "image": "https://avatars.githubusercontent.com/u/182382072?s=400&u=c2a11ae73cefd0250b2aa22dd2524fec5952745b&v=4",
+    "email": "criedudeja@gmail.com",
+    "phone": "+57 3213038969",
+    "url": "https://github.com/CrisDonZ",
+    "summary": "Desarrollador Junior y estudiante de ingeniería de sistemas de noveno semestre con experiencia autodidacta en proyectos personales en desarrollo backend y frontend, con certificaciones en computación en la nube a nivel de entrada. Manejo el trabajo en equipo y dispuesto a aprender.",
+    "location": {
+      "postalCode": "543050",
+      "city": "Pamplona",
+      "countryCode": "Colombia",
+      "region": "Norte de Santander"
+    },
+    "profiles": [
+      {
+      "network": "Linkedin",
+      "username": "Cristian Delgado",
+      "url": "https://www.linkedin.com/in/cristian-delgado-631837271/"
+      },
+      {
+        "network": "GitHub",
+        "username": "CrisDonZ",
+        "url": "https://github.com/CrisDonZ"
+      }
+  ]
+  },
+  "work": [
+    {
+    "name": "Company",
+    "position": "President",
+    "url": "https://company.com",
+    "startDate": "2013-01-01",
+    "endDate": "2014-01-01",
+    "summary": "Descriptlorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.ion…",
+    "highlights": [
+      "Started the company"
+    ]
+    },
+    {
+    "name": "Company",
+    "position": "President",
+    "url": "https://company.com",
+    "startDate": "2013-01-01",
+    "endDate": "2014-01-01",
+    "summary": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "highlights": [
+      "Started the company"
+    ]
+  }
+  ],
+  "education": [
+  {
+    "institution": "Universidad de Pamplona",
+    "url": "https://www.unipamplona.edu.co/",
+    "studyType": "Ingeniería de Sistemas",
+    "startDate": "2021-08-29",
+    "endDate": "Actualidad"
+  }
+
+],
+  "certificates": [{
+    "name": "The Structured Query Language (SQL)",
+    "date": "2025-23-01",
+    "issuer": "University Of Colorado Boulder",
+    "url": "https://coursera.org/share/8b5e161a0fe16d5024f2c74431eec22d"
+  },
+  {
+    "name": "Introduction to Cloud Computing",
+    "date": "2025-22-01",
+    "issuer": "IBM",
+    "url": "https://coursera.org/share/cbae790b3852fa838e7703151e7a6020"
+  },
+  {
+    "name": "AWS Cloud Technical Essentials",
+    "date": "2025-26-07",
+    "issuer": "AWS",
+    "url": "https://coursera.org/share/d2b75480f59878677fde3fcd5cbc3234"
+  }
+],
+  "skills": [
+    {
+      "name": "Html",
+      "level": "Alto",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Python",
+      "level": "Intermedio",
+      "keywords": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Scikit-learn"
+      ]
+    },
+    {
+      "name": "Bases de Datos",
+      "level": "Intermedio",
+      "keywords": [
+        "SQL",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Consultas"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Intermedio",
+      "keywords": [
+        "Data Cleaning",
+        "Análisis Exploratorio",
+        "Visualización de Datos",
+        "Machine Learning",
+        "Modelado Predictivo"
+      ]
+    },
+    {
+      "name": "Computación en la Nube",
+      "level": "Básico",
+      "keywords": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Despliegue de Aplicaciones",
+        "Almacenamiento en la Nube"
+      ]
+    }
+  ],
+  "languages": [
+    {
+    "language": "Ingles",
+    "fluency": "B2 - Intermedio Alto"
+    },
+    {
+      "language": "Español",
+      "fluency": "Nativo"
+    }
+],
+  "projects": [
+    {
+    "name": "Pokedex Web",
+    "description": "Un proyecto web que permite a los usuarios registrarse, ingresar y buscar información acerca de sus pokemon favoritos además de ver muchos otros pokemon",
+    "url": "https://pokemon",
+    "repo": "https://github.com/CrisDonZ/Pokedex-Web-",
+    "highlights": [
+      "Node.js",
+      "React",
+      "Javascript"
+    ]
+  },
+  {
+    "name": "API para Veterinaria",
+    "description": "Una API que se encarga de crear y gestionar usuarios de una veterinaria junto con sus mascotas",
+    "url": "https://pokemon",
+    "repo": "https://github.com/CrisDonZ/NodeApp",
+    "highlights": [
+      "Node.js",
+      "Swagger",
+      "Javascript"
+    ]
+  },
+  {
+    "name": "Cupido",
+    "description": "Una web de citas entre estudiantes dentro de una misma institución",
+    "url": "https://pokemon",
+    "repo": "https://github.com/cupidoUP-App",
+    "highlights": [
+      "Django",
+      "React",
+      "Typescript"
+    ]
+  },
+  
+  {
+    "name": "Sistema de Gestion de Estudiantes Escolar",
+    "description": "Una web dashboard que facilita a los docentes directores de grupo a orientar a los estudiantes",
+    "url": "https://pokemon",
+    "repo": "https://github.com/CrisDonZ/SistemaGestionEstudiantes",
+    "highlights": [
+      "Docker",
+      "React",
+      "Astro"
+    ]
+  }
+]
+}
