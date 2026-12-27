@@ -81,58 +81,63 @@
   ],
   "skills": [
     {
-      "name": "Html",
-      "level": "High",
+      "name": "Desarrollo Web",
+      "level": "Alto",
       "keywords": [
         "HTML",
         "CSS",
         "JavaScript",
+        "TypeScript",
         "React",
-        "Node.js"
+        "Astro"
       ]
     },
     {
-      "name": "CSS",
-      "level": "Intermediate",
+      "name": "Backend",
+      "level": "Intermedio",
       "keywords": [
-        "Data Cleaning",
-        "Exploratory Analysis",
-        "Data Visualization",
-        "Machine Learning",
-        "Predictive Modeling"
+        "Node.js",
+        "Django",
+        "APIs REST",
+        "Swagger"
       ]
     },
     {
-      "name": "Python",
-      "level": "Intermediate",
+      "name": "Python y Ciencia de Datos",
+      "level": "Intermedio",
       "keywords": [
         "Python",
         "Pandas",
         "NumPy",
         "Matplotlib",
-        "Scikit-learn"
+        "Scikit-learn",
+        "Limpieza de Datos",
+        "Análisis Exploratorio",
+        "Visualización de Datos",
+        "Machine Learning",
+        "Modelado Predictivo"
       ]
     },
     {
       "name": "Bases de Datos",
-      "level": "Intermediate",
+      "level": "Intermedio",
       "keywords": [
         "SQL",
         "PostgreSQL",
         "MySQL",
-        "MongoDB",
-        "Queries"
+        "MongoDB"
       ]
     },
     {
-      "name": "Computación en la Nube",
-      "level": "Basic",
+      "name": "Nube y DevOps",
+      "level": "Básico",
       "keywords": [
         "AWS",
         "Azure",
         "Google Cloud",
-        "Application Deployment",
-        "Cloud Storage"
+        "Docker",
+        "Despliegue de Aplicaciones",
+        "Almacenamiento en la Nube"
       ]
     }
   ],

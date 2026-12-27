@@ -1,40 +1,99 @@
 ---
 import Section from "./section.astro";
 import { skills } from '@cv';
+
+const all = skills.flatMap(({ keywords }) => keywords);
+const half = Math.ceil(all.length / 2);
+const rows = [all.slice(0, half), all.slice(half)];
 ---
 
 <Section title="Habilidades">
-    <ul>
-        {skills.map(
-            ({name}) => {
-                return(
-                    <li>
-                    <span>{name}</span>
-                    </li>
-                )
-                
-            }
-        )
-
-        }
-    </ul>
-
-<Section/>
+    <div class="carousel">
+        {rows.map((row) => (
+            <div class="track">
+                <ul>
+                    {row.map((skill) => <li>{skill}</li>)}
+                </ul>
+                {/* Copia para que el bucle no tenga saltos. */}
+                <ul class="copy" aria-hidden="true">
+                    {row.map((skill) => <li>{skill}</li>)}
+                </ul>
+            </div>
+        ))}
+    </div>
+</Section>
 
 <style>
+    .carousel{
+        --fade: 72px;
+        display: grid;
+        gap: 10px;
+        margin-top: 12px;
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent);
+        mask-image: linear-gradient(to right, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent);
+    }
+    .track{
+        display: flex;
+        width: max-content;
+        animation: slide 45s linear infinite;
+    }
+    .track:nth-child(even){
+        animation-duration: 65s; /* fila más larga: misma velocidad */
+        animation-direction: reverse;
+    }
     ul{
-        display: inline-flex;
-        gap: 8px;
-        flex-wrap: wrap;
-        justify-content: center;
-
+        display: flex;
+        flex-shrink: 0;
+        gap: 10px;
+        padding-right: 10px;
     }
     li{
-        padding: 0.2rem 0.6rem;
-        font-weight: 500;
-        border-radius: 4px;
-        background-color: var(--accent);
+        padding: 0.5rem 0.95rem;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background-color: var(--surface);
+        color: var(--text);
         font-size: 0.8rem;
-        color: var(--accent-contrast);
+        font-weight: 500;
+        white-space: nowrap;
+        transition: background-color .2s, border-color .2s, color .2s;
+    }
+    @keyframes slide{
+        to{ transform: translateX(-50%); }
+    }
+    @media (hover: hover){
+        .carousel:hover .track{
+            animation-play-state: paused;
+        }
+        li:hover{
+            border-color: var(--accent);
+            background-color: var(--accent);
+            color: var(--accent-contrast);
+        }
+    }
+    @media (max-width: 600px){
+        .carousel{
+            --fade: 36px;
+        }
+    }
+    /* Sin movimiento: todas las etiquetas a la vista en varias líneas. */
+    @media (prefers-reduced-motion: reduce){
+        .carousel{
+            -webkit-mask-image: none;
+            mask-image: none;
+        }
+        .track{
+            width: auto;
+            animation: none;
+        }
+        .copy{
+            display: none;
+        }
+        ul{
+            flex-shrink: 1;
+            flex-wrap: wrap;
+            padding-right: 0;
+        }
     }
 </style>

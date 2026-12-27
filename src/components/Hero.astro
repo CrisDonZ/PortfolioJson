@@ -19,7 +19,7 @@ const Perfiles: Record<string, any> ={
 <Section>
     <div class="container">
         <div class="info">
-            <h1>{name}<h1/>
+            <h1>{name}</h1>
             <h2>{label}</h2>
             <span>
                 {city}, {region}, {countryCode}
@@ -29,7 +29,7 @@ const Perfiles: Record<string, any> ={
                     email && (
                         <a
                             href={`mailto:${email}`}
-                            title="Enviar un correo electrónico a ${name} al correo ${email}"
+                            title={`Enviar un correo electrónico a ${name} a ${email}`}
                             class="email"
                             rel = "noopener noreferrer"
                             >
@@ -43,7 +43,7 @@ const Perfiles: Record<string, any> ={
                     phone && (
                         <a
                             href={`tel:${phone}`}
-                            title="Llamar pot telefono a ${name} al número ${phone}"
+                            title={`Llamar por teléfono a ${name} al número ${phone}`}
                             target="_blank"
                             rel = "noopener noreferrer"
                             >
@@ -74,7 +74,7 @@ const Perfiles: Record<string, any> ={
         </div>
 
         <figure>
-            <img src={image} alt="name"/>
+            <img src={image} alt={`Foto de ${name}`}/>
         </figure>
     </div>
 </Section>
