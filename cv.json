@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Cristian Eduardo Delgado Jaimes",
-    "label": "Junior Fullstack Programmer and Data Analyst",
+    "label": "Programador Fullstack Junior y Analista de Datos",
     "image": "https://avatars.githubusercontent.com/u/182382072?s=400&u=c2a11ae73cefd0250b2aa22dd2524fec5952745b&v=4",
     "email": "criedudeja@gmail.com",
     "phone": "+57 3213038969",
     "url": "https://github.com/CrisDonZ",
-    "summary": "Systems Engineering (9th semester). Backend/frontend development + data analysis with personal projects. Interested in cloud computing. Teamwork, continuous learning, and results-oriented approach.",
+    "summary": "Ingeniería de Sistemas (9° semestre). Desarrollo backend/frontend + análisis de datos con proyectos personales. Certificado en cloud computing. Trabajo en equipo, aprendizaje continuo y enfoque en resultados.",
     "location": {
       "postalCode": "543050",
       "city": "Pamplona",
@@ -52,11 +52,11 @@
   ],
   "education": [
     {
-      "institution": "University of Pamplona",
+      "institution": "Universidad de Pamplona",
       "url": "https://www.unipamplona.edu.co/",
-      "studyType": "Systems Engineering",
+      "studyType": "Ingeniería de Sistemas",
       "startDate": "2021-08-29",
-      "endDate": "Present"
+      "endDate": "Actualidad"
     }
   ],
   "certificates": [
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Databases",
+      "name": "Bases de Datos",
       "level": "Intermediate",
       "keywords": [
         "SQL",
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "name": "Cloud Computing",
+      "name": "Computación en la Nube",
       "level": "Basic",
       "keywords": [
         "AWS",
@@ -198,8 +198,8 @@
   ],
   "projects2": [
     {
-      "name": "Health Data Dashboard using PowerBI",
-      "description": "Interactive hospital analysis dashboard developed in Power BI with data from over 55,000 patients. Designed to support clinical and operational decision-making.",
+      "name": "Dashboard Health Data usando PowerBI",
+      "description": "Dashboard interactivo de análisis hospitalario desarrollado en Power BI con datos de más de 55,000 pacientes. Diseñado para apoyar la toma de decisiones clínicas y operativas.",
       "repo": "https://github.com/CrisDonZ/dashboard-hospital-powerbi.git",
       "highlights": [
         "Power BI",
@@ -207,8 +207,8 @@
       ]
     },
     {
-      "name": "Stress and Depression Dashboard in Adolescents using PowerBI",
-      "description": "Data analysis and visualization project developed as a Power BI practice exercise, exploring the relationship between social media use and mental health in adolescents.",
+      "name": "Dashboard Estrés y Depresión en Adolescentes usando PowerBI",
+      "description": "Proyecto de análisis y visualización de datos desarrollado como práctica de Power BI, explorando la relación entre el uso de redes sociales y la salud mental en adolescentes.",
       "repo": "https://github.com/CrisDonZ/Dashboard-Estres-y-Depresion-en-Adolescentes.git",
       "highlights": [
         "Power BI",
@@ -218,7 +218,7 @@
     },
     {
       "name": "Data visualization Tipcharts",
-      "description": "Data visualization notebook using the Tips dataset from Seaborn, comparing the syntax and options of Matplotlib and Seaborn.",
+      "description": "Notebook de visualización de datos usando el dataset Tips de Seaborn, comparando la sintaxis y opciones de Matplotlib y Seaborn.",
       "repo": "https://github.com/CrisDonZ/DataVisualizationTips.git",
       "highlights": [
         "Python",
