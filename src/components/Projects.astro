@@ -1,78 +1,32 @@
 ---
 import Section from "./section.astro";
+import ProjectCard from "./ProjectCard.astro";
 import { projects } from "@cv";
 ---
 
-<Section title="Proyectos" subtitle="Algunos de mis proyectos más recientes.">
-    <ul>
+<Section title="Proyectos">
+  <ul>
     {
-      projects.map(
-        ({ url, description, highlights, name, repo}) => {
-          return (
-            <li>
-              <article>
-                <header>
-                  <h3>
-                    <a href={url} target="_blank" title={`Ver el proyecto ${name}`}>
-                      {name}
-                    </a>
-                  </h3>
-                  <p>{description}</p>
-                  <p>
-                    Repositorio: {repo ? <a href={repo} target="_blank" title={`Ver el repositorio de ${name}`}>{repo}</a> : 'No disponible'}
-                  </p>
-                </header>
-                <footer>
-                  {highlights.map((highlight) => {
-                    return <span>{highlight}</span>
-                  })}
-                </footer>
-              </article>
-            </li>
-          )
-        }
-      )
+      projects.map((project) => (
+        <li>
+          <ProjectCard {...project} />
+        </li>
+      ))
     }
   </ul>
-<Section/>
+</Section>
 
 <style>
+  ul {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+
+  @media (max-width: 600px) {
     ul {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 1rem;
+      grid-template-columns: minmax(0, 1fr);
     }
-
-    article{
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
-        border-radius: 6px;
-        padding: 16px;
-        border: 1px solid #f2f2f2;
-        height: 100%;   
-        background-color: none;
-    }
-    article a{
-        color: #111
-    }
-    article header h3 {
-        margin-bottom: 5px;
-    }
-    footer{
-        display: flex;
-        gap: 4px;
-        font-size: 0.6rem;
-        
-        
-    }
-
-    footer span {
-        color: #f2f2f2;
-        background-color: #78a77b;
-        border-radius: 2px;
-        padding: 0.3rem 0.6rem;
-        flex-wrap: wrap;
-        font-weight: 500;
-    }
+  }
 </style>

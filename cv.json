@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Cristian Eduardo Delgado Jaimes",
-    "label": "Programador React Junior",
+    "label": "Junior Fullstack Programmer and Data Analyst",
     "image": "https://avatars.githubusercontent.com/u/182382072?s=400&u=c2a11ae73cefd0250b2aa22dd2524fec5952745b&v=4",
     "email": "criedudeja@gmail.com",
     "phone": "+57 3213038969",
     "url": "https://github.com/CrisDonZ",
-    "summary": "Desarrollador Junior y estudiante de ingeniería de sistemas de noveno semestre con experiencia autodidacta en proyectos personales en desarrollo backend y frontend, con certificaciones en computación en la nube a nivel de entrada. Manejo el trabajo en equipo y dispuesto a aprender.",
+    "summary": "Systems Engineering (9th semester). Backend/frontend development + data analysis with personal projects. Interested in cloud computing. Teamwork, continuous learning, and results-oriented approach.",
     "location": {
       "postalCode": "543050",
       "city": "Pamplona",
@@ -15,74 +15,74 @@
     },
     "profiles": [
       {
-      "network": "Linkedin",
-      "username": "Cristian Delgado",
-      "url": "https://www.linkedin.com/in/cristian-delgado-631837271/"
+        "network": "Linkedin",
+        "username": "Cristian Delgado",
+        "url": "https://www.linkedin.com/in/cristian-delgado-631837271/"
       },
       {
         "network": "GitHub",
         "username": "CrisDonZ",
         "url": "https://github.com/CrisDonZ"
       }
-  ]
+    ]
   },
   "work": [
     {
-    "name": "Company",
-    "position": "President",
-    "url": "https://company.com",
-    "startDate": "2013-01-01",
-    "endDate": "2014-01-01",
-    "summary": "Descriptlorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.ion…",
-    "highlights": [
-      "Started the company"
-    ]
+      "name": "Company",
+      "position": "President",
+      "url": "https://company.com",
+      "startDate": "2013-01-01",
+      "endDate": "2014-01-01",
+      "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "highlights": [
+        "Started the company"
+      ]
     },
     {
-    "name": "Company",
-    "position": "President",
-    "url": "https://company.com",
-    "startDate": "2013-01-01",
-    "endDate": "2014-01-01",
-    "summary": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-    "highlights": [
-      "Started the company"
-    ]
-  }
+      "name": "Company",
+      "position": "President",
+      "url": "https://company.com",
+      "startDate": "2013-01-01",
+      "endDate": "2014-01-01",
+      "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "highlights": [
+        "Started the company"
+      ]
+    }
   ],
   "education": [
-  {
-    "institution": "Universidad de Pamplona",
-    "url": "https://www.unipamplona.edu.co/",
-    "studyType": "Ingeniería de Sistemas",
-    "startDate": "2021-08-29",
-    "endDate": "Actualidad"
-  }
-
-],
-  "certificates": [{
-    "name": "The Structured Query Language (SQL)",
-    "date": "2025-23-01",
-    "issuer": "University Of Colorado Boulder",
-    "url": "https://coursera.org/share/8b5e161a0fe16d5024f2c74431eec22d"
-  },
-  {
-    "name": "Introduction to Cloud Computing",
-    "date": "2025-22-01",
-    "issuer": "IBM",
-    "url": "https://coursera.org/share/cbae790b3852fa838e7703151e7a6020"
-  },
-  {
-    "name": "AWS Cloud Technical Essentials",
-    "date": "2025-26-07",
-    "issuer": "AWS",
-    "url": "https://coursera.org/share/d2b75480f59878677fde3fcd5cbc3234"
-  }
-],
+    {
+      "institution": "University of Pamplona",
+      "url": "https://www.unipamplona.edu.co/",
+      "studyType": "Systems Engineering",
+      "startDate": "2021-08-29",
+      "endDate": "Present"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "The Structured Query Language (SQL)",
+      "date": "2025-01-23",
+      "issuer": "University Of Colorado Boulder",
+      "url": "https://coursera.org/share/8b5e161a0fe16d5024f2c74431eec22d"
+    },
+    {
+      "name": "Introduction to Cloud Computing",
+      "date": "2025-01-22",
+      "issuer": "IBM",
+      "url": "https://coursera.org/share/cbae790b3852fa838e7703151e7a6020"
+    },
+    {
+      "name": "AWS Cloud Technical Essentials",
+      "date": "2025-07-26",
+      "issuer": "AWS",
+      "url": "https://coursera.org/share/d2b75480f59878677fde3fcd5cbc3234"
+    }
+  ],
   "skills": [
     {
       "name": "Html",
-      "level": "Alto",
+      "level": "High",
       "keywords": [
         "HTML",
         "CSS",
@@ -92,8 +92,19 @@
       ]
     },
     {
+      "name": "CSS",
+      "level": "Intermediate",
+      "keywords": [
+        "Data Cleaning",
+        "Exploratory Analysis",
+        "Data Visualization",
+        "Machine Learning",
+        "Predictive Modeling"
+      ]
+    },
+    {
       "name": "Python",
-      "level": "Intermedio",
+      "level": "Intermediate",
       "keywords": [
         "Python",
         "Pandas",
@@ -103,94 +114,117 @@
       ]
     },
     {
-      "name": "Bases de Datos",
-      "level": "Intermedio",
+      "name": "Databases",
+      "level": "Intermediate",
       "keywords": [
         "SQL",
         "PostgreSQL",
         "MySQL",
         "MongoDB",
-        "Consultas"
+        "Queries"
       ]
     },
     {
-      "name": "CSS",
-      "level": "Intermedio",
-      "keywords": [
-        "Data Cleaning",
-        "Análisis Exploratorio",
-        "Visualización de Datos",
-        "Machine Learning",
-        "Modelado Predictivo"
-      ]
-    },
-    {
-      "name": "Computación en la Nube",
-      "level": "Básico",
+      "name": "Cloud Computing",
+      "level": "Basic",
       "keywords": [
         "AWS",
         "Azure",
         "Google Cloud",
-        "Despliegue de Aplicaciones",
-        "Almacenamiento en la Nube"
+        "Application Deployment",
+        "Cloud Storage"
       ]
     }
   ],
   "languages": [
     {
-    "language": "Ingles",
-    "fluency": "B2 - Intermedio Alto"
+      "language": "English",
+      "fluency": "B2 - Upper Intermediate"
     },
     {
-      "language": "Español",
-      "fluency": "Nativo"
+      "language": "Spanish",
+      "fluency": "Native"
     }
-],
+  ],
   "projects": [
     {
-    "name": "Pokedex Web",
-    "description": "Un proyecto web que permite a los usuarios registrarse, ingresar y buscar información acerca de sus pokemon favoritos además de ver muchos otros pokemon",
-    "url": "https://pokemon",
-    "repo": "https://github.com/CrisDonZ/Pokedex-Web-",
-    "highlights": [
-      "Node.js",
-      "React",
-      "Javascript"
-    ]
-  },
-  {
-    "name": "API para Veterinaria",
-    "description": "Una API que se encarga de crear y gestionar usuarios de una veterinaria junto con sus mascotas",
-    "url": "https://pokemon",
-    "repo": "https://github.com/CrisDonZ/NodeApp",
-    "highlights": [
-      "Node.js",
-      "Swagger",
-      "Javascript"
-    ]
-  },
-  {
-    "name": "Cupido",
-    "description": "Una web de citas entre estudiantes dentro de una misma institución",
-    "url": "https://pokemon",
-    "repo": "https://github.com/cupidoUP-App",
-    "highlights": [
-      "Django",
-      "React",
-      "Typescript"
-    ]
-  },
-  
-  {
-    "name": "Sistema de Gestion de Estudiantes Escolar",
-    "description": "Una web dashboard que facilita a los docentes directores de grupo a orientar a los estudiantes",
-    "url": "https://pokemon",
-    "repo": "https://github.com/CrisDonZ/SistemaGestionEstudiantes",
-    "highlights": [
-      "Docker",
-      "React",
-      "Astro"
-    ]
-  }
-]
+      "name": "Pokedex Web",
+      "description": "Web donde los usuarios se registran, inician sesión y buscan información de sus Pokémon favoritos, además de explorar muchos otros.",
+      "url": "https://grand-beignet-93fc4c.netlify.app",
+      "repo": "https://github.com/CrisDonZ/Pokedex-Web-",
+      "image": "pokedex",
+      "highlights": [
+        "React",
+        "Node.js",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Web Jurisprudencial",
+      "description": "Sitio sobre la responsabilidad por el uso indebido de la IA en despachos judiciales, con buscador de sentencias, juego y un chatbot que responde con las fuentes.",
+      "url": "https://webjurisprudencial.pages.dev",
+      "repo": "https://github.com/CrisDonZ/WebJurisprudencial",
+      "image": "webjurisprudencial",
+      "highlights": [
+        "Astro",
+        "FastAPI",
+        "RAG"
+      ]
+    },
+    {
+      "name": "Proyecto PAZ",
+      "description": "Pacífica: asistente que orienta a víctimas del conflicto armado en Colombia sobre sus derechos y responde solo con normas y sentencias. Versión inicial.",
+      "url": "https://pacifica-demo.onrender.com",
+      "repo": "https://github.com/CrisDonZ/proyectoPAZ",
+      "image": "proyectopaz",
+      "highlights": [
+        "Astro",
+        "Python",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "Cupido",
+      "description": "Una web de citas entre estudiantes de una misma institución.",
+      "url": "",
+      "repo": "https://github.com/cupidoUP-App",
+      "image": "cupido",
+      "highlights": [
+        "Django",
+        "React",
+        "TypeScript"
+      ]
+    }
+  ],
+  "projects2": [
+    {
+      "name": "Health Data Dashboard using PowerBI",
+      "description": "Interactive hospital analysis dashboard developed in Power BI with data from over 55,000 patients. Designed to support clinical and operational decision-making.",
+      "repo": "https://github.com/CrisDonZ/dashboard-hospital-powerbi.git",
+      "highlights": [
+        "Power BI",
+        "DAX"
+      ]
+    },
+    {
+      "name": "Stress and Depression Dashboard in Adolescents using PowerBI",
+      "description": "Data analysis and visualization project developed as a Power BI practice exercise, exploring the relationship between social media use and mental health in adolescents.",
+      "repo": "https://github.com/CrisDonZ/Dashboard-Estres-y-Depresion-en-Adolescentes.git",
+      "highlights": [
+        "Power BI",
+        "Kaggle datasets",
+        "DAX"
+      ]
+    },
+    {
+      "name": "Data visualization Tipcharts",
+      "description": "Data visualization notebook using the Tips dataset from Seaborn, comparing the syntax and options of Matplotlib and Seaborn.",
+      "repo": "https://github.com/CrisDonZ/DataVisualizationTips.git",
+      "highlights": [
+        "Python",
+        "Seaborn",
+        "Matplotlib"
+      ]
+    }
+  ]
 }

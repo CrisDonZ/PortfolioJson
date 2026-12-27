@@ -1,0 +1,311 @@
+---
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+import GitHub from "@/icons/GitHub.astro";
+
+interface Props {
+  name: string;
+  description: string;
+  url?: string;
+  repo?: string;
+  image: string;
+  highlights: string[];
+}
+
+const { name, description, url, repo, image, highlights } = Astro.props;
+
+const screenshots = import.meta.glob<{ default: ImageMetadata }>(
+  "/src/assets/projects/*.webp",
+  { eager: true },
+);
+const screenshot = screenshots[`/src/assets/projects/${image}.webp`]?.default;
+
+// Sin despliegue (url vacía) la tarjeta es un bloque normal, no un enlace.
+const Card = url ? "a" : "div";
+const linkProps = url
+  ? { href: url, target: "_blank", rel: "noopener noreferrer" }
+  : {};
+---
+
+<article>
+  <div class="scene" data-tilt>
+    <div class="tilt" data-tilt-target>
+      <Card class="card" {...linkProps}>
+        {
+          screenshot && (
+            <Image
+              class="media"
+              src={screenshot}
+              alt=""
+              widths={[270, 400, 540, 810]}
+              sizes="(max-width: 600px) calc(100vw - 8rem), 270px"
+            />
+          )
+        }
+        <div class="overlay"></div>
+        <div class="text">
+          <h3>{name}</h3>
+          <ul aria-label="Tecnologías">
+            {highlights.map((highlight) => <li>{highlight}</li>)}
+          </ul>
+        </div>
+        {
+          url ? (
+            <>
+              <span class="arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 18 18 6M8 6h10v10" />
+                </svg>
+              </span>
+              <span class="sr-only">(se abre en una pestaña nueva)</span>
+            </>
+          ) : (
+            <span class="badge">Actualmente fuera de línea</span>
+          )
+        }
+      </Card>
+    </div>
+  </div>
+
+  <div class="caption">
+    <p>{description}</p>
+    {
+      repo && (
+        <a
+          class="repo"
+          href={repo}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Repositorio de ${name} en GitHub (se abre en una pestaña nueva)`}
+        >
+          <span class="repo-icon" aria-hidden="true"><GitHub /></span>
+          Repositorio
+        </a>
+      )
+    }
+  </div>
+</article>
+
+<style>
+  article {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .scene {
+    perspective: 1000px;
+  }
+
+  .tilt {
+    transform-style: preserve-3d;
+  }
+
+  .card {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #222;
+    color: #fff;
+  }
+
+  .media,
+  .overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .media {
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .overlay {
+    background-image: linear-gradient(#0000001a, #000000b3 80%, #000000e6);
+  }
+
+  /* Difumina la captura bajo el título para que sus textos no se mezclen. */
+  .overlay::before {
+    content: "";
+    position: absolute;
+    inset: 55% 0 0;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    -webkit-mask-image: linear-gradient(transparent, #000 35%);
+    mask-image: linear-gradient(transparent, #000 35%);
+  }
+
+  .text {
+    position: absolute;
+    inset: auto 16px 14px;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+    line-height: 1.25;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 4px;
+    font-size: 0.7rem;
+    line-height: 1.5;
+    color: #ffffffe0;
+  }
+
+  li:not(:last-child)::after {
+    content: "·";
+    margin-inline: 0.45em;
+  }
+
+  /* Fondo propio: las capturas traen su menú justo en esta esquina. */
+  .arrow,
+  .badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #ffffff40;
+    border-radius: 20px;
+    background-color: #111111e0;
+    color: #fff;
+  }
+
+  .arrow {
+    width: 32px;
+  }
+
+  .arrow svg {
+    transition: transform 500ms ease;
+  }
+
+  .badge {
+    height: 28px;
+    padding-inline: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+
+  a.card:focus-visible .arrow svg {
+    transform: rotate(45deg);
+  }
+
+  @media (hover: hover) {
+    a.card:hover .arrow svg {
+      transform: rotate(45deg);
+    }
+  }
+
+  a:focus-visible {
+    outline: 3px solid var(--text, #111);
+    outline-offset: 4px;
+  }
+
+  .caption {
+    padding-inline: 4px;
+  }
+
+  .caption p {
+    color: var(--muted, #535353);
+    font-size: 0.8rem;
+  }
+
+  .repo {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    padding-block: 6px;
+    border-radius: 4px;
+    color: var(--text, #111);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .repo:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .repo-icon {
+    display: flex;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .arrow svg {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  const MAX_DEG = 5;
+  const SMOOTHING_MS = 110; // constante de tiempo: se asienta en unos 400 ms
+
+  const canTilt = window.matchMedia(
+    "(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)",
+  );
+
+  document.querySelectorAll<HTMLElement>("[data-tilt]").forEach((scene) => {
+    const el = scene.querySelector<HTMLElement>("[data-tilt-target]");
+    if (!el) return;
+
+    const target = { x: 0, y: 0 };
+    const current = { x: 0, y: 0 };
+    let frame = 0;
+    let last = 0;
+
+    const step = (now: number) => {
+      const ease = 1 - Math.exp(-(now - last) / SMOOTHING_MS);
+      last = now;
+      current.x += (target.x - current.x) * ease;
+      current.y += (target.y - current.y) * ease;
+
+      const settled =
+        Math.abs(target.x - current.x) < 0.01 &&
+        Math.abs(target.y - current.y) < 0.01;
+      if (settled) Object.assign(current, target);
+
+      el.style.transform =
+        current.x || current.y
+          ? `rotateX(${current.x}deg) rotateY(${current.y}deg)`
+          : "";
+      frame = settled ? 0 : requestAnimationFrame(step);
+    };
+
+    const tiltTo = (x: number, y: number) => {
+      target.x = x;
+      target.y = y;
+      if (!frame) {
+        last = performance.now();
+        frame = requestAnimationFrame(step);
+      }
+    };
+
+    scene.addEventListener("pointermove", (event) => {
+      if (!canTilt.matches || event.pointerType === "touch") return;
+      const rect = scene.getBoundingClientRect();
+      const px = (event.clientX - rect.left) / rect.width - 0.5;
+      const py = (event.clientY - rect.top) / rect.height - 0.5;
+      tiltTo(-py * 2 * MAX_DEG, px * 2 * MAX_DEG);
+    });
+    scene.addEventListener("pointerleave", () => tiltTo(0, 0));
+    canTilt.addEventListener("change", () => tiltTo(0, 0));
+  });
+</script>

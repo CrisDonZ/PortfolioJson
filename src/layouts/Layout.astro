@@ -1,3 +1,7 @@
+---
+import ThemeToggle from '@/components/ThemeToggle.astro';
+---
+
 <!doctype html>
 <html lang="es">
 	<head>
@@ -5,6 +9,17 @@
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
+		<script is:inline>
+			// Fija el tema antes del primer pintado para evitar parpadeos.
+			(function () {
+				var theme = null;
+				try { theme = localStorage.getItem('theme'); } catch (e) {}
+				if (theme !== 'light' && theme !== 'dark') {
+					theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				}
+				document.documentElement.dataset.theme = theme;
+			})();
+		</script>
 		<title>Astro Basics</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,14 +29,55 @@
 		<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 	</head>
 	<body>
+		<ThemeToggle />
 		<slot />
 	</body>
 </html>
 
 <style is:global>
+	/* Registradas como color para poder animarlas al cambiar de tema. */
+	@property --bg{ syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+	@property --surface{ syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+	@property --text{ syntax: '<color>'; inherits: true; initial-value: #111111; }
+	@property --muted{ syntax: '<color>'; inherits: true; initial-value: #535353; }
+	@property --border{ syntax: '<color>'; inherits: true; initial-value: #dddddd; }
+
+	:root{
+		color-scheme: light;
+		--bg: #ffffff;
+		--surface: #ffffff;
+		--text: #111111;
+		--muted: #535353;
+		--border: #dddddd;
+		--accent: #78a77b;
+		--accent-contrast: #0d1f0f;
+		--accent-2: #67b2c3;
+		--accent-2-contrast: #06222a;
+		--icon: forestgreen;
+		--icon-bg: #e4e4e4;
+	}
+	html[data-theme="dark"]{
+		color-scheme: dark;
+		--bg: #121413;
+		--surface: #1b1e1c;
+		--text: #ececea;
+		--muted: #b1b6b2;
+		--border: #343936;
+		--accent: #86b889;
+		--accent-2: #74b9c9;
+		--icon: #86b889;
+		--icon-bg: #262b28;
+	}
+	@media (prefers-reduced-motion: no-preference){
+		html.theme-transition{
+			transition: --bg .2s, --surface .2s, --text .2s, --muted .2s, --border .2s;
+		}
+	}
+
 	html{
-		font-family: 'Montserrat', sans-serif;
-		background-color: #ffff;
+		font-family:Verdana, Geneva, Tahoma, sans-serif;
+		background-color: var(--bg);
+		color: var(--text);
 		letter-spacing: -0.025rem;
 	}
 	body,
@@ -50,7 +106,7 @@
 	}
 
 	p{
-		color: #535353;
+		color: var(--muted);
 		font-size: .8rem;
 		line-height: 1.5;
 		margin: 0;
